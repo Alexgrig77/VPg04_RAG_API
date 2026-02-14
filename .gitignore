@@ -1,0 +1,29 @@
+# Среда и секреты
+venv/
+.venv/
+.env
+.env.local
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.egg/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Прочее
+*.log
+.DS_Store
+Thumbs.db
